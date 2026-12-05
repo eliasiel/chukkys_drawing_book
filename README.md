@@ -58,15 +58,40 @@ flutter run
 
 Start an Android emulator or connect a device first. The application uses landscape orientation and immersive system UI.
 
-## Validate
+## Tests and validation
+
+The project includes **387 automated unit and widget tests**, all passing in the latest validation run with Flutter 3.41.6 on December 5, 2026. Static analysis and the Android debug build also passed.
+
+| Area | What the tests exercise | Test sources |
+| --- | --- | --- |
+| Drawing interactions | Controller state, navigation, asynchronous revision guards, pixel output, and drawing workflows | [Drawing tests](test/features/drawing/) |
+| Fill algorithms | Raster flood fill, shape filling, vector regions, masks, and edge halos | [Flood fill](test/flood_fill_engine_test.dart), [shape fill](test/shape_fill_engine_test.dart), [bucket fill](test/bucket_fill_test.dart) |
+| Local persistence | Saved drawing state, thumbnails, and disk-backed storage | [Storage tests](test/data/) |
+| Free drawing | Paper choices, color selection, labels, and save keys | [Free-drawing tests](test/features/free_drawing/) |
+| Assets and shared UI | Theme/page asset references, region masks, colors, strings, and app startup | [Core tests](test/core/), [startup test](test/widget_test.dart) |
+
+Run the full suite from the repository root; no connected device is required:
+
+```sh
+flutter pub get
+flutter test
+```
+
+Run a focused group or test file:
+
+```sh
+flutter test test/features/drawing/
+flutter test test/data/saved_drawings_store_disk_test.dart
+```
+
+For static analysis and an Android build check:
 
 ```sh
 flutter analyze
-flutter test
 flutter build apk --debug
 ```
 
-Tests cover drawing operations, fill behavior, persistence, navigation, and widget regressions. Device testing is still needed for audio/video playback, lifecycle behavior, and screen-size differences.
+The test count describes executed tests, not a measured code-coverage percentage. Device testing is still needed for audio/video playback, lifecycle behavior, and screen-size differences.
 
 ## Project status and limitations
 
