@@ -2,7 +2,7 @@
 
 A landscape drawing and coloring app built with Flutter. Children can fill themed illustrations or create their own pictures using brushes, shapes, letters, and stickers. Artwork is saved locally between sessions.
 
-![Themed coloring with the paint bucket](docs/images/themed-coloring.jpg)
+![Animated intro title screen](docs/images/intro.png)
 
 ## Features
 
@@ -16,11 +16,15 @@ The current application has no account flow or cloud synchronization. Advertisin
 
 ## Screenshots
 
+Themed coloring with the paint bucket:
+
+![Themed coloring with the paint bucket](docs/images/themed-coloring.jpg)
+
 Free drawing with shapes and stickers:
 
 ![Free drawing canvas](docs/images/free-drawing.png)
 
-These images are existing phone captures from the project.
+The intro image is a supplied capture; the drawing images are existing phone captures from the project.
 
 ## Architecture
 
@@ -66,7 +70,7 @@ Tests cover drawing operations, fill behavior, persistence, navigation, and widg
 
 ## Project status and limitations
 
-The core drawing and coloring flows are implemented. Android is the primary target; the other Flutter platform directories are scaffolding and do not imply platform validation. Saved drawings remain in app-private storage, with no user-facing backup or synchronization workflow.
+The core drawing and coloring flows are implemented. This repository targets Android. Platform runners for iOS, web, Linux, macOS, and Windows are not included or validated. Saved drawings remain in app-private storage, with no user-facing backup or synchronization workflow.
 
 Release signing uses local Android configuration and is separate from the debug build above. Signing keys, raw animation exports, store drafts, and full screenshot collections are excluded from version control.
 

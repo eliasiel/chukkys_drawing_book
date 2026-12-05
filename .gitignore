@@ -1,4 +1,4 @@
-# ── OS / editor noise ─────────────────────────────────────────────────────────
+# â”€â”€ OS / editor noise â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
 .DS_Store
 Thumbs.db
 desktop.ini
@@ -6,7 +6,7 @@ desktop.ini
 *.swo
 *~
 
-# ── IDE (personal / machine-specific) ─────────────────────────────────────────
+# â”€â”€ IDE (personal / machine-specific) â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
 .idea/
 *.iml
 *.ipr
@@ -16,7 +16,7 @@ desktop.ini
 !.vscode/launch.json
 !.vscode/tasks.json
 
-# ── Secrets & signing (never commit) ────────────────────────────────────────
+# â”€â”€ Secrets & signing (never commit) â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
 .env
 .env.*
 !.env.example
@@ -29,11 +29,11 @@ desktop.ini
 **/secrets.json
 **/credentials.json
 
-# ── Project local (IDE / tooling) ─────────────────────────────────────────────
+# â”€â”€ Project local (IDE / tooling) â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
 .cursor/
 .metadata
 
-# ── Flutter / Dart ────────────────────────────────────────────────────────────
+# â”€â”€ Flutter / Dart â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
 .dart_tool/
 .flutter-plugins
 .flutter-plugins-dependencies
@@ -60,7 +60,7 @@ coverage/
 app.*.symbols
 app.*.map.json
 
-# ── Android build outputs ─────────────────────────────────────────────────────
+# â”€â”€ Android build outputs â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
 **/android/.gradle/
 **/android/local.properties
 **/android/**/captures/
@@ -75,7 +75,7 @@ app.*.map.json
 *.ap_
 *.dex
 
-# ── iOS / macOS (Pods & Xcode user state) ───────────────────────────────────
+# â”€â”€ iOS / macOS (Pods & Xcode user state) â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
 **/ios/Pods/
 **/ios/**/xcuserdata/
 **/ios/**/DerivedData/
@@ -83,31 +83,31 @@ app.*.map.json
 **/macos/**/xcuserdata/
 **/macos/**/DerivedData/
 
-# ── Windows / Linux desktop build ─────────────────────────────────────────────
+# â”€â”€ Windows / Linux desktop build â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
 **/windows/flutter/ephemeral/
 **/linux/flutter/ephemeral/
 
-# ── Logs & crash dumps ───────────────────────────────────────────────────────
+# â”€â”€ Logs & crash dumps â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
 *.log
 *.stackdump
 *.salive
 hs_err_pid*
 *.hprof
 
-# ── Flutter-generated Android registrant ─────────────────────────────────────
+# â”€â”€ Flutter-generated Android registrant â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
 **/android/app/src/main/java/io/flutter/plugins/GeneratedPluginRegistrant.java
 
-# ── Kotlin / Gradle extras (module-level, outside app/build/) ─────────────────
+# â”€â”€ Kotlin / Gradle extras (module-level, outside app/build/) â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
 **/.kotlin/
 **/android/build/
 **/build/reports/
 
-# ── Windows duplicate / scratch asset copies ─────────────────────────────────
+# â”€â”€ Windows duplicate / scratch asset copies â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
 
 # Unused Lottie/HTML export scratch (not referenced in pubspec paths)
 assets/animation/demo/
 
-# ── Misc local / scratch ──────────────────────────────────────────────────────
+# â”€â”€ Misc local / scratch â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
 .atom/
 .build/
 .buildlog/
@@ -149,3 +149,10 @@ tools/test_download_svg_preview.png
 /Screenshots/
 /store/
 /scripts/
+
+# This repository targets Android; other platform runners stay local.
+/ios/
+/web/
+/linux/
+/macos/
+/windows/
