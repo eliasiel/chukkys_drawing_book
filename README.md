@@ -16,6 +16,14 @@ The current application has no account flow or cloud synchronization. Advertisin
 
 ## Screenshots
 
+Choose between themed coloring and free drawing:
+
+![Drawing mode selection](docs/images/mode-selection.png)
+
+Browse the coloring themes:
+
+![Theme selection with space, beach, and monster illustrations](docs/images/theme-selection.png)
+
 Themed coloring with the paint bucket:
 
 ![Themed coloring with the paint bucket](docs/images/themed-coloring.jpg)
