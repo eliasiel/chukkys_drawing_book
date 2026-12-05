@@ -1,0 +1,17 @@
+# Local Android SDK path (machine-specific)
+local.properties
+
+# Gradle cache (not the wrapper — gradlew must be committed)
+.gradle/
+build/
+**/captures/
+.cxx/
+.kotlin/
+
+# Release signing — never publish
+key.properties
+**/*.keystore
+**/*.jks
+**/*.p12
+upload-keystore.jks
+upload-keystore.p12

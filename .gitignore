@@ -1,0 +1,151 @@
+# ── OS / editor noise ─────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*.swo
+*~
+
+# ── IDE (personal / machine-specific) ─────────────────────────────────────────
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/*
+!.vscode/extensions.json
+!.vscode/launch.json
+!.vscode/tasks.json
+
+# ── Secrets & signing (never commit) ────────────────────────────────────────
+.env
+.env.*
+!.env.example
+*.pem
+**/key.properties
+**/*.jks
+**/*.keystore
+**/google-services.json
+**/GoogleService-Info.plist
+**/secrets.json
+**/credentials.json
+
+# ── Project local (IDE / tooling) ─────────────────────────────────────────────
+.cursor/
+.metadata
+
+# ── Flutter / Dart ────────────────────────────────────────────────────────────
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+.pub-cache/
+.pub/
+build/
+coverage/
+**/doc/api/
+
+# FVM (if used)
+.fvm/
+
+# Generated / local Flutter metadata
+**/ios/Flutter/.last_build_id
+**/ios/Flutter/Generated.xcconfig
+**/ios/Flutter/flutter_export_environment.sh
+**/ios/Flutter/ephemeral/
+**/macos/Flutter/ephemeral/
+**/macos/Flutter/Generated.xcconfig
+**/macos/Flutter/flutter_export_environment.sh
+
+# Symbolication / obfuscation outputs
+app.*.symbols
+app.*.map.json
+
+# ── Android build outputs ─────────────────────────────────────────────────────
+**/android/.gradle/
+**/android/local.properties
+**/android/**/captures/
+**/android/**/.cxx/
+**/android/app/debug/
+**/android/app/profile/
+**/android/app/release/
+
+# APK / AAB artifacts (often copied to project root during testing)
+*.apk
+*.aab
+*.ap_
+*.dex
+
+# ── iOS / macOS (Pods & Xcode user state) ───────────────────────────────────
+**/ios/Pods/
+**/ios/**/xcuserdata/
+**/ios/**/DerivedData/
+**/macos/Pods/
+**/macos/**/xcuserdata/
+**/macos/**/DerivedData/
+
+# ── Windows / Linux desktop build ─────────────────────────────────────────────
+**/windows/flutter/ephemeral/
+**/linux/flutter/ephemeral/
+
+# ── Logs & crash dumps ───────────────────────────────────────────────────────
+*.log
+*.stackdump
+*.salive
+hs_err_pid*
+*.hprof
+
+# ── Flutter-generated Android registrant ─────────────────────────────────────
+**/android/app/src/main/java/io/flutter/plugins/GeneratedPluginRegistrant.java
+
+# ── Kotlin / Gradle extras (module-level, outside app/build/) ─────────────────
+**/.kotlin/
+**/android/build/
+**/build/reports/
+
+# ── Windows duplicate / scratch asset copies ─────────────────────────────────
+
+# Unused Lottie/HTML export scratch (not referenced in pubspec paths)
+assets/animation/demo/
+
+# ── Misc local / scratch ──────────────────────────────────────────────────────
+.atom/
+.build/
+.buildlog/
+.history
+.svn/
+.swiftpm/
+migrate_working_dir/
+
+# Debug screenshots at project root (e.g. flutter_01.png)
+/flutter_*.png
+
+# OneDrive / sync conflict copies
+*conflict*
+~$*
+
+# Signing containers and local review material
+*.p12
+*.pfx
+.local/
+
+# Python tooling caches and scratch output
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.bak
+tools/flood_fill_scan_report.json
+tools/test_download_svg_preview.png
+
+# Source artwork and animation exports; keep only shipped media
+/assets/HQ/
+/assets/animation/*
+!/assets/animation/Intro_alpha_hq.webm
+!/assets/animation/Intro_hq.mp4
+!/assets/animation/Theme/
+/assets/Fonts/CherryBombOne-Regular.ttf
+
+# Full capture sets, store drafts, and local device/release workflows
+/Screenshots/
+/store/
+/scripts/

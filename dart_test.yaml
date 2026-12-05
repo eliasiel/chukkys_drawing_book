@@ -1,0 +1,3 @@
+# Used by `dart test` / `flutter test`.
+# expanded = one line per test as it runs (file + group + test name = what it does).
+reporter: expanded

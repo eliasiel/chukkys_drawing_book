@@ -1,0 +1,47 @@
+{
+  "version": 1,
+  "canvasWidth": 1600,
+  "canvasHeight": 900,
+  "pages": {
+    "assets/images/Animals/1-coloring-page-of-a-small-turtle-walking-slowly--.svg": {
+      "asset": "assets/demo/themed/animals_turtle_colored.png",
+      "title": "Animals \u2014 Turtle"
+    },
+    "assets/images/Animals/coloring-page-of-a-fluffy-sheep-standing-in-a-fiel.svg": {
+      "asset": "assets/demo/themed/animals_sheep_colored.png",
+      "title": "Animals \u2014 Sheep"
+    },
+    "assets/images/Dinosaurs/coloring-page-of-a-friendly-tyrannosaurus-rex-stan (1).svg": {
+      "asset": "assets/demo/themed/dinosaurs_trex_colored.png",
+      "title": "Dinosaurs \u2014 T-Rex"
+    },
+    "assets/images/Fantasy/coloring-page-of-a-magical-unicorn-standing-on-a-h.svg": {
+      "asset": "assets/demo/themed/fantasy_unicorn_colored.png",
+      "title": "Fantasy \u2014 Unicorn"
+    },
+    "assets/images/Space/coloring-page-of-a-rocket-ship-launching-into-spac.svg": {
+      "asset": "assets/demo/themed/space_rocket_colored.png",
+      "title": "Space \u2014 Rocket"
+    },
+    "assets/images/The Beach/coloring-page-of-a-beach-umbrella-and-chair-facing.svg": {
+      "asset": "assets/demo/themed/beach_umbrella_colored.png",
+      "title": "The Beach \u2014 Umbrella"
+    },
+    "assets/images/Monsters/coloring-page-of-a-friendly-cartoon-monster-with-b.svg": {
+      "asset": "assets/demo/themed/monsters_cartoon_colored.png",
+      "title": "Monsters \u2014 Friendly cartoon monster"
+    },
+    "assets/images/Transportation/coloring-page-of-a-cheerful-train-with-rounded-wag.svg": {
+      "asset": "assets/demo/themed/transportation_train_colored.png",
+      "title": "Transportation \u2014 Train"
+    },
+    "assets/images/Holidays/coloring-page-of-a-family-decorating-a-christmas-t.svg": {
+      "asset": "assets/demo/themed/holidays_christmas_colored.png",
+      "title": "Holidays \u2014 Christmas tree"
+    },
+    "assets/images/Family/coloring-page-of-a-family-celebrating-a-birthday-w.svg": {
+      "asset": "assets/demo/themed/family_birthday_colored.png",
+      "title": "Family \u2014 Birthday"
+    }
+  }
+}

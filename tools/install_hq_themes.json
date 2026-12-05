@@ -1,0 +1,260 @@
+{
+  "animals": {
+    "hq_dir": "Animals",
+    "dst_dir": "Animals",
+    "hq_sources": [
+      "coloring-page-of-a-cute-baby-elephant-sitting-with.svg",
+      "coloring-page-of-a-cute-cat-sitting-calmly--smooth.svg",
+      "coloring-page-of-a-cute-koala-hugging-a-tree-branc.svg",
+      "coloring-page-of-a-fluffy-sheep-standing-in-a-fiel.svg",
+      "coloring-page-of-a-friendly-lion-with-a-fluffy-man.svg",
+      "coloring-page-of-a-happy-giraffe-standing-tall-wit.svg",
+      "coloring-page-of-a-playful-dolphin-jumping-over-wa.svg",
+      "cute-baby-bear-floating-in-a-flamingo-pool-float--.svg",
+      "1-coloring-page-of-a-small-turtle-walking-slowly--.svg",
+      "coloring-page-of-a-cute-panda-sitting-and-eating-b.svg",
+      "coloring-page-of-a-smiling-giraffe-standing-beside.svg"
+    ],
+    "targets": [
+      "coloring-page-of-a-cute-baby-elephant-sitting-with.svg",
+      "coloring-page-of-a-cute-cat-sitting-calmly--smooth.svg",
+      "coloring-page-of-a-cute-koala-hugging-a-tree-branc.svg",
+      "coloring-page-of-a-fluffy-sheep-standing-in-a-fiel.svg",
+      "coloring-page-of-a-friendly-lion-with-a-fluffy-man.svg",
+      "coloring-page-of-a-happy-giraffe-standing-tall-wit.svg",
+      "coloring-page-of-a-playful-dolphin-jumping-over-wa.svg",
+      "cute-baby-bear-floating-in-a-flamingo-pool-float--.svg",
+      "1-coloring-page-of-a-small-turtle-walking-slowly--.svg",
+      "coloring-page-of-a-cute-panda-sitting-and-eating-b.svg",
+      "coloring-page-of-a-smiling-giraffe-standing-beside.svg"
+    ]
+  },
+  "beach": {
+    "hq_dir": "The Beach",
+    "dst_dir": "The Beach",
+    "hq_sources": [
+      "coloring-page-of-a-beach-umbrella-and-chair-facing.svg",
+      "coloring-page-of-a-cheerful-crab-on-the-beach-with.svg",
+      "coloring-page-of-a-cute-seashell-lying-in-the-sand.svg",
+      "coloring-page-of-a-friendly-beach-bucket-and-shove.svg",
+      "coloring-page-of-a-friendly-mermaid-sitting-on-a-r.svg",
+      "coloring-page-of-a-friendly-sea-turtle-walking-on-.svg",
+      "coloring-page-of-a-happy-dolphin-jumping-over-ocea.svg",
+      "coloring-page-of-a-happy-starfish-resting-on-the-s.svg",
+      "coloring-page-of-a-simple-sandcastle-with-flags-an.svg",
+      "coloring-page-of-a-small-boat-floating-near-the-be.svg",
+      "coloring-page-of-a-sunny-beach-with-palm-trees--ge.svg"
+    ],
+    "targets": [
+      "coloring-page-of-a-beach-umbrella-and-chair-facing.svg",
+      "coloring-page-of-a-cheerful-crab-on-the-beach-with.svg",
+      "coloring-page-of-a-cute-seashell-lying-in-the-sand.svg",
+      "coloring-page-of-a-friendly-beach-bucket-and-shove.svg",
+      "coloring-page-of-a-friendly-mermaid-sitting-on-a-r.svg",
+      "coloring-page-of-a-friendly-sea-turtle-walking-on-.svg",
+      "coloring-page-of-a-happy-dolphin-jumping-over-ocea.svg",
+      "coloring-page-of-a-happy-starfish-resting-on-the-s.svg",
+      "coloring-page-of-a-simple-sandcastle-with-flags-an.svg",
+      "coloring-page-of-a-small-boat-floating-near-the-be.svg",
+      "coloring-page-of-a-sunny-beach-with-palm-trees--ge.svg"
+    ]
+  },
+  "dinos": {
+    "hq_dir": "Dinosaurs",
+    "dst_dir": "Dinosaurs",
+    "hq_sources": [
+      "coloring-page-of-a-friendly-tyrannosaurus-rex-stan (1).svg",
+      "coloring-page-of-a-friendly-tyrannosaurus-rex-stan (2).svg",
+      "coloring-page-of-a-horned-triceratops-standing-cal (1).svg",
+      "coloring-page-of-a-horned-triceratops-standing-cal (2).svg",
+      "coloring-page-of-a-sail-backed-spinosaurus-standin.svg",
+      "coloring-page-of-a-sail-backed-spinosaurus-standin (1).svg",
+      "coloring-page-of-a-small-compsognathus-walking-on-.svg",
+      "coloring-page-of-an-ankylosaurus-with-a-club-tail-.svg",
+      "coloring-page-of-a-plated-stegosaurus-walking-besi.svg"
+    ],
+    "targets": [
+      "coloring-page-of-a-friendly-tyrannosaurus-rex-stan (1).svg",
+      "coloring-page-of-a-friendly-tyrannosaurus-rex-stan (2).svg",
+      "coloring-page-of-a-horned-triceratops-standing-cal (1).svg",
+      "coloring-page-of-a-horned-triceratops-standing-cal (2).svg",
+      "coloring-page-of-a-sail-backed-spinosaurus-standin.svg",
+      "coloring-page-of-a-sail-backed-spinosaurus-standin (1).svg",
+      "coloring-page-of-a-small-compsognathus-walking-on-.svg",
+      "coloring-page-of-an-ankylosaurus-with-a-club-tail-.svg",
+      "coloring-page-of-a-plated-stegosaurus-walking-besi.svg"
+    ]
+  },
+  "family": {
+    "hq_dir": "Family",
+    "dst_dir": "Family",
+    "hq_sources": [
+      "coloring-page-of-a-family-baking-cookies-in-a-kitc.svg",
+      "coloring-page-of-a-family-celebrating-a-birthday-w.svg",
+      "coloring-page-of-a-family-having-a-picnic-on-a-bla.svg",
+      "coloring-page-of-a-family-playing-with-a-ball-outd.svg",
+      "coloring-page-of-a-family-reading-a-book-together-.svg",
+      "coloring-page-of-a-family-riding-bikes-together-on.svg",
+      "coloring-page-of-a-family-walking-a-dog-in-a-simpl.svg",
+      "coloring-page-of-a-happy-family-holding-hands-in-a.svg",
+      "coloring-page-of-a-parent-and-child-hugging-with-b.svg",
+      "coloring-page-of-a-happy-family-sitting-together-o.svg",
+      "coloring-page-of-a-parent-and-child-holding-hands-.svg"
+    ],
+    "targets": [
+      "coloring-page-of-a-family-baking-cookies-in-a-kitc.svg",
+      "coloring-page-of-a-family-celebrating-a-birthday-w.svg",
+      "coloring-page-of-a-family-having-a-picnic-on-a-bla.svg",
+      "coloring-page-of-a-family-playing-with-a-ball-outd.svg",
+      "coloring-page-of-a-family-reading-a-book-together-.svg",
+      "coloring-page-of-a-family-riding-bikes-together-on.svg",
+      "coloring-page-of-a-family-walking-a-dog-in-a-simpl.svg",
+      "coloring-page-of-a-happy-family-holding-hands-in-a.svg",
+      "coloring-page-of-a-parent-and-child-hugging-with-b.svg",
+      "coloring-page-of-a-happy-family-sitting-together-o.svg",
+      "coloring-page-of-a-parent-and-child-holding-hands-.svg"
+    ]
+  },
+  "fantasy": {
+    "hq_dir": "Fantasy",
+    "dst_dir": "Fantasy",
+    "hq_sources": [
+      "coloring-page-of-a-magical-unicorn-standing-on-a-h.svg",
+      "coloring-page-of-a-magical-unicorn-standing-on-a-h (1).svg",
+      "coloring-page-of-a-fairy-with-delicate-wings-flyin.svg",
+      "coloring-page-of-a-fairy-with-delicate-wings-flyin (1).svg",
+      "coloring-page-of-a-friendly-dragon-sitting-with-fo.svg",
+      "coloring-page-of-a-friendly-dragon-sitting-with-fo (1).svg",
+      "coloring-page-of-a-mermaid-sitting-on-a-rock-with-.svg",
+      "coloring-page-of-a-mermaid-sitting-on-a-rock-with- (1).svg",
+      "coloring-page-of-a-princess-in-a-long-flowing-gown (1).svg",
+      "coloring-page-of-a-friendly-dragon-sitting-on-a-ca.svg",
+      "coloring-page-of-a-unicorn-walking-through-a-magic.svg"
+    ],
+    "targets": [
+      "coloring-page-of-a-magical-unicorn-standing-on-a-h.svg",
+      "coloring-page-of-a-magical-unicorn-standing-on-a-h (1).svg",
+      "coloring-page-of-a-fairy-with-delicate-wings-flyin.svg",
+      "coloring-page-of-a-fairy-with-delicate-wings-flyin (1).svg",
+      "coloring-page-of-a-friendly-dragon-sitting-with-fo.svg",
+      "coloring-page-of-a-friendly-dragon-sitting-with-fo (1).svg",
+      "coloring-page-of-a-mermaid-sitting-on-a-rock-with-.svg",
+      "coloring-page-of-a-mermaid-sitting-on-a-rock-with- (1).svg",
+      "coloring-page-of-a-princess-in-a-long-flowing-gown (1).svg",
+      "coloring-page-of-a-friendly-dragon-sitting-on-a-ca.svg",
+      "coloring-page-of-a-unicorn-walking-through-a-magic.svg"
+    ]
+  },
+  "holidays": {
+    "hq_dir": "Hollyday",
+    "dst_dir": "Holidays",
+    "hq_sources": [
+      "coloring-page-of-a-family-decorating-a-christmas-t.svg",
+      "coloring-page-of-a-family-decorating-stockings-by-.svg",
+      "coloring-page-of-a-family-having-a-festive-new-yea.svg",
+      "coloring-page-of-children-celebrating-a-birthday-w.svg",
+      "coloring-page-of-children-in-halloween-costumes-st.svg",
+      "coloring-page-of-children-lighting-candles-for-han.svg",
+      "coloring-page-of-kids-building-a-snowman-during-wi.svg",
+      "coloring-page-of-kids-in-costumes-trick-or-treatin.svg",
+      "coloring-page-of-a-christmas-tree-decorated-with-o.svg",
+      "coloring-page-of-halloween-pumpkins-with-smiling-f.svg"
+    ],
+    "targets": [
+      "coloring-page-of-a-family-decorating-a-christmas-t.svg",
+      "coloring-page-of-a-family-decorating-stockings-by-.svg",
+      "coloring-page-of-a-family-having-a-festive-new-yea.svg",
+      "coloring-page-of-children-celebrating-a-birthday-w.svg",
+      "coloring-page-of-children-in-halloween-costumes-st.svg",
+      "coloring-page-of-children-lighting-candles-for-han.svg",
+      "coloring-page-of-kids-building-a-snowman-during-wi.svg",
+      "coloring-page-of-kids-in-costumes-trick-or-treatin.svg",
+      "coloring-page-of-a-christmas-tree-decorated-with-o.svg",
+      "coloring-page-of-halloween-pumpkins-with-smiling-f.svg"
+    ]
+  },
+  "monsters": {
+    "hq_dir": "Monsters",
+    "dst_dir": "Monsters",
+    "hq_sources": [
+      "coloring-page-of-a-cute-monster-holding-a-balloon-.svg",
+      "coloring-page-of-a-fluffy-monster-with-small-horns.svg",
+      "coloring-page-of-a-monster-with-striped-body-and-h.svg",
+      "coloring-page-of-a-round-monster-with-tiny-legs-an.svg",
+      "coloring-page-of-a-sleepy-monster-lying-down-with-.svg",
+      "coloring-page-of-a-small-monster-sitting-and-smili.svg",
+      "coloring-page-of-a-friendly-cartoon-monster-with-b.svg",
+      "c--users-elias-onedrive-desktop-py-app-kids-kids-d.svg"
+    ],
+    "targets": [
+      "coloring-page-of-a-cute-monster-holding-a-balloon-.svg",
+      "coloring-page-of-a-fluffy-monster-with-small-horns.svg",
+      "coloring-page-of-a-monster-with-striped-body-and-h.svg",
+      "coloring-page-of-a-round-monster-with-tiny-legs-an.svg",
+      "coloring-page-of-a-sleepy-monster-lying-down-with-.svg",
+      "coloring-page-of-a-small-monster-sitting-and-smili.svg",
+      "coloring-page-of-a-friendly-cartoon-monster-with-b.svg",
+      "c--users-elias-onedrive-desktop-py-app-kids-kids-d.svg"
+    ]
+  },
+  "space": {
+    "hq_dir": "Space",
+    "dst_dir": "Space",
+    "hq_sources": [
+      "coloring-page-of-a-rocket-ship-launching-into-spac.svg",
+      "coloring-page-of-an-astronaut-floating-in-space-wi.svg",
+      "coloring-page-of-an-astronaut-inside-a-spaceship-c.svg",
+      "coloring-page-of-a-man-standing-on-the-moon-surfac.svg",
+      "coloring-page-of-a-cute-alien-floating-slightly-ab.svg",
+      "coloring-page-of-a-cute-alien-with-three-eyes-and-.svg",
+      "coloring-page-of-a-planet-with-rings-like-saturn--.svg",
+      "coloring-page-of-a-satellite-with-solar-panels-flo.svg",
+      "coloring-page-of-a-ufo-hovering-above-ground--smoo.svg",
+      "coloring-page-of-a-futuristic-spaceship-traveling-.svg",
+      "coloring-page-of-an-astronaut-floating-in-space-ne.svg"
+    ],
+    "targets": [
+      "coloring-page-of-a-rocket-ship-launching-into-spac.svg",
+      "coloring-page-of-an-astronaut-floating-in-space-wi.svg",
+      "coloring-page-of-an-astronaut-inside-a-spaceship-c.svg",
+      "coloring-page-of-a-man-standing-on-the-moon-surfac.svg",
+      "coloring-page-of-a-cute-alien-floating-slightly-ab.svg",
+      "coloring-page-of-a-cute-alien-with-three-eyes-and-.svg",
+      "coloring-page-of-a-planet-with-rings-like-saturn--.svg",
+      "coloring-page-of-a-satellite-with-solar-panels-flo.svg",
+      "coloring-page-of-a-ufo-hovering-above-ground--smoo.svg",
+      "coloring-page-of-a-futuristic-spaceship-traveling-.svg",
+      "coloring-page-of-an-astronaut-floating-in-space-ne.svg"
+    ]
+  },
+  "transportation": {
+    "hq_dir": "Transportation",
+    "dst_dir": "Transportation",
+    "hq_sources": [
+      "coloring-page-of-a-cheerful-train-with-rounded-wag.svg",
+      "coloring-page-of-a-cute-airplane-flying-among-simp.svg",
+      "coloring-page-of-a-cute-rocket-ship-blasting-into-.svg",
+      "coloring-page-of-a-friendly-bicycle-with-a-basket-.svg",
+      "coloring-page-of-a-friendly-bus-with-big-windows-a.svg",
+      "coloring-page-of-a-friendly-hot-air-balloon-floati.svg",
+      "coloring-page-of-a-happy-submarine-underwater-with.svg",
+      "coloring-page-of-a-playful-helicopter-with-spinnin.svg",
+      "coloring-page-of-a-small-sailboat-with-a-happy-exp.svg",
+      "coloring-page-of-a-smiling-cartoon-car-driving-on-.svg",
+      "coloring-page-of-a-classic-airplane-flying-above-c.svg"
+    ],
+    "targets": [
+      "coloring-page-of-a-cheerful-train-with-rounded-wag.svg",
+      "coloring-page-of-a-cute-airplane-flying-among-simp.svg",
+      "coloring-page-of-a-cute-rocket-ship-blasting-into-.svg",
+      "coloring-page-of-a-friendly-bicycle-with-a-basket-.svg",
+      "coloring-page-of-a-friendly-bus-with-big-windows-a.svg",
+      "coloring-page-of-a-friendly-hot-air-balloon-floati.svg",
+      "coloring-page-of-a-happy-submarine-underwater-with.svg",
+      "coloring-page-of-a-playful-helicopter-with-spinnin.svg",
+      "coloring-page-of-a-small-sailboat-with-a-happy-exp.svg",
+      "coloring-page-of-a-smiling-cartoon-car-driving-on-.svg",
+      "coloring-page-of-a-classic-airplane-flying-above-c.svg"
+    ]
+  }
+}

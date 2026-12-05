@@ -1,0 +1,12 @@
+# Copy to key.properties (same folder as this file) and fill in real values.
+# key.properties is gitignored — never commit secrets.
+#
+# Generate a keystore (run once, from the android/ directory):
+#   keytool -genkey -v -keystore upload-keystore.jks -keyalg RSA -keysize 2048 -validity 10000 -alias upload
+#
+# Example paths: place upload-keystore.jks (or .p12) in android/ and set:
+storePassword=YOUR_STORE_PASSWORD
+keyPassword=YOUR_KEY_PASSWORD
+keyAlias=upload
+storeFile=upload-keystore.jks
+# Or PKCS12: storeFile=upload-keystore.p12

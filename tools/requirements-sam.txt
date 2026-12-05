@@ -1,0 +1,7 @@
+# Interactive labeling UI + optional SAM workflow
+-r requirements.txt
+gradio>=4.0.0
+
+# Optional — real SAM segmentation (large download + GPU recommended):
+# pip install torch segment-anything
+# Download checkpoint: https://github.com/facebookresearch/segment-anything#model-checkpoints
