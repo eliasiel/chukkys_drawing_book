@@ -24,7 +24,7 @@ Free drawing with shapes and stickers:
 
 ![Free drawing canvas](docs/images/free-drawing.png)
 
-The intro image is a supplied capture; the drawing images are existing phone captures from the project.
+The intro image is a frame from the opening animation; the drawing images are existing phone captures from the project.
 
 ## Architecture
 
